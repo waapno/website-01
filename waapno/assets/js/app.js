@@ -31,14 +31,26 @@ var T={
      ring:"strong hands ♥ soft heart ♥ strong hands ♥ soft heart ♥",
      lockTip:"locked — IRL only",lockMsg:"this one's locked ♡ IRL only",
      thanks:["Got it. You just made my day ♡","Aww, right back at you ♥","Careful, I'm blushing over here","That one hit the heart ♡"],
-     q:["Crazy lifestyle.","Tough on the outside, poetry on the inside.","I'll carry the heavy stuff. You just carry the vibes.","Romance isn't dead. It just streams in English.","Hold the door, hold the hand, hold the chat together."]},
+q:[
+  "IRL explorer. Life beyond the screen.",
+  "No script. Just a trail and a little curiosity.",
+  "I'll carry the backpack. You bring the good vibes.",
+  "The best moments aren't planned. They're found along the way.",
+  "Different places. Shared moments. One chat."
+]},
  cz:{hello:"ahoj, zlato",tag:"streamy v angličtině · silné ruce, měkké srdce",badge:"STREAMY V ANGLIČTINĚ",soft:"BEZNADĚJNÝ ROMANTIK",
      gSub:"HLAVNÍ KANÁLY",iSub:"REÁLNÝ ŽIVOT",gSec:"Kde mě najdeš",iSec:"Můj reálný svět",portalTo:"IRL",portalBack:"MAIN",
      lang:"EN",ttl:"Waapno — Odkazy",visits:"návštěv",another:"další ♡",sendLove:"Pošli lásku",sign:"s láskou, Waapno",
      ring:"silné ruce ♥ měkké srdce ♥ silné ruce ♥ měkké srdce ♥",
      lockTip:"zamčeno — jen IRL",lockMsg:"tenhle je zamčenej ♡ jen IRL",
      thanks:["Mám to. Udělal jsi mi den ♡","Aww, posílám zpátky ♥","Pozor, červenám se","Tohle trefilo srdce ♡"],
-     q:["Crazy lifestyle.","Zvenku drsňák, uvnitř poezie.","Těžký věci unesu já. Ty nes jen dobrou náladu.","Romantika neumřela. Jen streamuje anglicky.","Podržet dveře, podržet ruku, podržet chat pohromadě."]}
+q:[
+  "IRL explorer. Život za hranicemi obrazovky.",
+  "Bez scénáře. Jen cesta a trocha zvědavosti.",
+  "Batoh vezmu já. Ty přines dobrou náladu.",
+  "Nejlepší chvíle nenaplánuješ. Najdeš je cestou.",
+  "Různá místa. Společné zážitky. Jeden chat."
+]}
 };
 var S={lang:"en",mode:"gaming",flipped:{},qi:0};
 try{var qs=new URLSearchParams(location.search);S.lang=qs.get("lang")==="cz"?"cz":(localStorage.getItem("sip-lang")||"en");
