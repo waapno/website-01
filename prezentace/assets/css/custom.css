@@ -72,12 +72,31 @@
         padding: 64px 12px 24px;
     }
 
+    .full-left.sips-open .sips-side-logo {
+        display: flex;
+        position: static;
+        width: 100%;
+        height: 96px;
+        flex-shrink: 0;
+        background: none;
+    }
+
+    .full-left.sips-open .sips-side-logo img {
+        width: min(220px, 82%);
+        max-height: 100%;
+        object-fit: contain;
+    }
+
     .full-left.sips-open .nav-container {
         position: static !important;
         display: flex;
         flex-direction: column;
         gap: 4px;
         width: 100%;
+        max-height: none;
+        margin: 0 auto;
+        overflow: visible;
+        flex-shrink: 0;
     }
 
     .full-left.sips-open .dekor-after-nav { display: none; }
@@ -131,11 +150,7 @@
     z-index: 3;
 }
 .sips-side-logo a {
-    display: flex;
-    width: 100%;
-    height: 100%;
-    align-items: center;
-    justify-content: center;
+    display: contents;
     pointer-events: auto;
 }
 .sips-side-logo img {
