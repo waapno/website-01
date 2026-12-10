@@ -1,0 +1,455 @@
+{
+ "generated": "2026-12-10T18:00:00Z",
+ "players": [
+  {
+   "uuid": "0c5c7fd0-a6a3-4450-a513-270e269e0d37",
+   "name": "Emberlord",
+   "rank": "Admin",
+   "balance": 2248152,
+   "kills": 336,
+   "deaths": 495,
+   "playtime": 102302,
+   "skills": {
+    "level": 47,
+    "class": "Swordsman"
+   },
+   "kingdom": "Ashborne",
+   "kingdom_role": "King",
+   "first_join": "2026-10-02T18:00:00Z",
+   "last_seen": "2026-12-08T12:00:00Z"
+  },
+  {
+   "uuid": "1738f7d9-3d9c-4724-91e2-0b8f6b0d549b",
+   "name": "Pyro_Kai",
+   "rank": "Default",
+   "balance": 1781062,
+   "kills": 93,
+   "deaths": 232,
+   "playtime": 65581,
+   "skills": {
+    "level": 106,
+    "class": "Archer"
+   },
+   "kingdom": "Frostvale",
+   "kingdom_role": "Member",
+   "first_join": "2026-11-07T18:00:00Z",
+   "last_seen": "2026-12-04T01:00:00Z"
+  },
+  {
+   "uuid": "3898d190-f9eb-4acc-8cb1-e29c658cda14",
+   "name": "AshFang",
+   "rank": "Admin",
+   "balance": 2335321,
+   "kills": 595,
+   "deaths": 309,
+   "playtime": 143243,
+   "skills": {
+    "level": 38,
+    "class": "Arbalist"
+   },
+   "kingdom": "Obsidian Pact",
+   "kingdom_role": "Member",
+   "first_join": "2026-11-17T18:00:00Z",
+   "last_seen": "2026-12-05T00:00:00Z"
+  },
+  {
+   "uuid": "2e44158b-ae97-4a94-90ed-a82f8f6d0558",
+   "name": "Cinderella_mc",
+   "rank": "Admin",
+   "balance": 2439907,
+   "kills": 589,
+   "deaths": 167,
+   "playtime": 602551,
+   "skills": {
+    "level": 82,
+    "class": "Vampire"
+   },
+   "kingdom": "Goldcrest",
+   "kingdom_role": "Member",
+   "first_join": "2026-10-19T18:00:00Z",
+   "last_seen": "2026-12-09T18:00:00Z"
+  },
+  {
+   "uuid": "9e7769b1-0f42-45b4-907a-70c31012f037",
+   "name": "IceQueenMia",
+   "rank": "VIP+",
+   "balance": 2082613,
+   "kills": 565,
+   "deaths": 374,
+   "playtime": 717051,
+   "skills": {
+    "level": 69,
+    "class": "Arbalist"
+   },
+   "kingdom": "Frostvale",
+   "kingdom_role": "King",
+   "first_join": "2026-08-28T18:00:00Z",
+   "last_seen": "2026-12-07T10:00:00Z"
+  },
+  {
+   "uuid": "3f98e277-4cbd-47ad-9c90-a9587403e430",
+   "name": "Glacier22",
+   "rank": "Default",
+   "balance": 754496,
+   "kills": 604,
+   "deaths": 482,
+   "playtime": 736548,
+   "skills": {
+    "level": 100,
+    "class": "Vampire"
+   },
+   "kingdom": "Ashborne",
+   "kingdom_role": "Admin",
+   "first_join": "2026-11-25T18:00:00Z",
+   "last_seen": "2026-12-04T15:00:00Z"
+  },
+  {
+   "uuid": "72e6cc3a-babc-4d20-97ee-05cde00902c7",
+   "name": "SnowyTom",
+   "rank": "VIP",
+   "balance": 307526,
+   "kills": 542,
+   "deaths": 263,
+   "playtime": 127400,
+   "skills": {
+    "level": 66,
+    "class": "Arbalist"
+   },
+   "kingdom": "Frostvale",
+   "kingdom_role": "Mod",
+   "first_join": "2026-11-14T18:00:00Z",
+   "last_seen": "2026-12-02T17:00:00Z"
+  },
+  {
+   "uuid": "0a097c97-6bf4-4c69-bd2c-af82eeeacbe2",
+   "name": "VoidWalker_",
+   "rank": "Default",
+   "balance": 326063,
+   "kills": 355,
+   "deaths": 87,
+   "playtime": 805310,
+   "skills": {
+    "level": 72,
+    "class": "Priest"
+   },
+   "kingdom": "Obsidian Pact",
+   "kingdom_role": "King",
+   "first_join": "2026-10-23T18:00:00Z",
+   "last_seen": "2026-12-03T09:00:00Z"
+  },
+  {
+   "uuid": "119a72d1-74c9-4f6a-8c01-1cdd9474031b",
+   "name": "ObbyGod",
+   "rank": "Default",
+   "balance": 393070,
+   "kills": 613,
+   "deaths": 264,
+   "playtime": 286651,
+   "skills": {
+    "level": 61,
+    "class": "Archer"
+   },
+   "kingdom": "Goldcrest",
+   "kingdom_role": "Mod",
+   "first_join": "2026-11-28T18:00:00Z",
+   "last_seen": "2026-12-02T23:00:00Z"
+  },
+  {
+   "uuid": "72158370-d269-49a5-ae65-8f33fe3b890b",
+   "name": "Nyx_Shadow",
+   "rank": "VIP",
+   "balance": 1618626,
+   "kills": 667,
+   "deaths": 305,
+   "playtime": 704733,
+   "skills": {
+    "level": 45,
+    "class": "Swordsman"
+   },
+   "kingdom": "Thornwood",
+   "kingdom_role": "Mod",
+   "first_join": "2026-10-07T18:00:00Z",
+   "last_seen": "2026-12-07T00:00:00Z"
+  },
+  {
+   "uuid": "37dc76fb-0f17-4300-be62-aa0a1df9fd78",
+   "name": "KingSipz",
+   "rank": "Owner",
+   "balance": 1206076,
+   "kills": 177,
+   "deaths": 322,
+   "playtime": 139223,
+   "skills": {
+    "level": 95,
+    "class": "Vampire"
+   },
+   "kingdom": "Goldcrest",
+   "kingdom_role": "King",
+   "first_join": "2026-10-16T18:00:00Z",
+   "last_seen": "2026-12-06T14:00:00Z"
+  },
+  {
+   "uuid": "4720771f-8ca8-4811-a6d2-287672fdf202",
+   "name": "GoldDigger69",
+   "rank": "VIP+",
+   "balance": 1806238,
+   "kills": 87,
+   "deaths": 95,
+   "playtime": 580547,
+   "skills": {
+    "level": 36,
+    "class": "Arbalist"
+   },
+   "kingdom": "Frostvale",
+   "kingdom_role": "Admin",
+   "first_join": "2026-10-21T18:00:00Z",
+   "last_seen": "2026-12-03T12:00:00Z"
+  },
+  {
+   "uuid": "3b618676-26bb-4dbd-ad1c-9af0153e7c2a",
+   "name": "Midas_Touch",
+   "rank": "Default",
+   "balance": 979182,
+   "kills": 241,
+   "deaths": 87,
+   "playtime": 16249,
+   "skills": {
+    "level": 63,
+    "class": "Mage"
+   },
+   "kingdom": "Obsidian Pact",
+   "kingdom_role": "Admin",
+   "first_join": "2026-11-02T18:00:00Z",
+   "last_seen": "2026-12-07T18:00:00Z"
+  },
+  {
+   "uuid": "9c1caaf7-5e87-46ed-88da-f4016b4013ef",
+   "name": "Moss_Hunter",
+   "rank": "Default",
+   "balance": 1336854,
+   "kills": 9,
+   "deaths": 84,
+   "playtime": 135187,
+   "skills": {
+    "level": 89,
+    "class": "Devil"
+   },
+   "kingdom": "Thornwood",
+   "kingdom_role": "King",
+   "first_join": "2026-09-17T18:00:00Z",
+   "last_seen": "2026-12-03T19:00:00Z"
+  },
+  {
+   "uuid": "dfe01893-f3ae-40b6-87ac-1491def88334",
+   "name": "LeafyBoi",
+   "rank": "Default",
+   "balance": 2346255,
+   "kills": 472,
+   "deaths": 470,
+   "playtime": 415039,
+   "skills": {
+    "level": 51,
+    "class": "Arbalist"
+   },
+   "kingdom": "Thornwood",
+   "kingdom_role": "Member",
+   "first_join": "2026-10-16T18:00:00Z",
+   "last_seen": "2026-12-09T16:00:00Z"
+  },
+  {
+   "uuid": "fc132d0d-113d-417d-b0cb-c97d0fef7928",
+   "name": "Thornax",
+   "rank": "VIP+",
+   "balance": 1848623,
+   "kills": 654,
+   "deaths": 215,
+   "playtime": 173787,
+   "skills": {
+    "level": 15,
+    "class": "Priest"
+   },
+   "kingdom": "Ashborne",
+   "kingdom_role": "Admin",
+   "first_join": "2026-09-20T18:00:00Z",
+   "last_seen": "2026-12-10T05:00:00Z"
+  },
+  {
+   "uuid": "19f9919c-895f-47b3-a6b9-4c7f9118bb16",
+   "name": "LoneWolfCZ",
+   "rank": "VIP",
+   "balance": 107458,
+   "kills": 109,
+   "deaths": 10,
+   "playtime": 77331,
+   "skills": {
+    "level": 112,
+    "class": "Vampire"
+   },
+   "kingdom": null,
+   "kingdom_role": null,
+   "first_join": "2026-09-18T18:00:00Z",
+   "last_seen": "2026-12-06T18:00:00Z"
+  },
+  {
+   "uuid": "9a2ef80f-58ee-4571-b499-8d7c4093f6de",
+   "name": "Pepik_PvP",
+   "rank": "VIP",
+   "balance": 1989235,
+   "kills": 157,
+   "deaths": 334,
+   "playtime": 132409,
+   "skills": {
+    "level": 15,
+    "class": "Eidolon"
+   },
+   "kingdom": null,
+   "kingdom_role": null,
+   "first_join": "2026-10-07T18:00:00Z",
+   "last_seen": "2026-12-05T16:00:00Z"
+  },
+  {
+   "uuid": "bfeaa155-1a28-47b3-a4e4-e25a15fc899e",
+   "name": "xX_Sniper_Xx",
+   "rank": "VIP",
+   "balance": 1110970,
+   "kills": 500,
+   "deaths": 169,
+   "playtime": 505471,
+   "skills": {
+    "level": 107,
+    "class": "Mage"
+   },
+   "kingdom": null,
+   "kingdom_role": null,
+   "first_join": "2026-09-30T18:00:00Z",
+   "last_seen": "2026-12-10T13:00:00Z"
+  },
+  {
+   "uuid": "2587be6b-5c9b-4f35-873b-e078f3b7a50d",
+   "name": "Bard4Life",
+   "rank": "Default",
+   "balance": 2278730,
+   "kills": 215,
+   "deaths": 496,
+   "playtime": 31956,
+   "skills": {
+    "level": 98,
+    "class": "Devil"
+   },
+   "kingdom": null,
+   "kingdom_role": null,
+   "first_join": "2026-10-28T18:00:00Z",
+   "last_seen": "2026-12-03T22:00:00Z"
+  },
+  {
+   "uuid": "84b5a818-42d8-4208-986f-40f6b239f3c7",
+   "name": "NoobSlayer",
+   "rank": "VIP",
+   "balance": 701125,
+   "kills": 889,
+   "deaths": 56,
+   "playtime": 376574,
+   "skills": {
+    "level": 99,
+    "class": "Vampire"
+   },
+   "kingdom": null,
+   "kingdom_role": null,
+   "first_join": "2026-09-28T18:00:00Z",
+   "last_seen": "2026-12-05T00:00:00Z"
+  },
+  {
+   "uuid": "9cfc8652-3919-4242-a2ed-dbbd5464ecc2",
+   "name": "Kuba_Mc",
+   "rank": "Default",
+   "balance": 819001,
+   "kills": 802,
+   "deaths": 267,
+   "playtime": 848834,
+   "skills": {
+    "level": 31,
+    "class": "Arbalist"
+   },
+   "kingdom": null,
+   "kingdom_role": null,
+   "first_join": "2026-09-02T18:00:00Z",
+   "last_seen": "2026-12-08T08:00:00Z"
+  },
+  {
+   "uuid": "076b3e36-bb23-43f5-9b06-258e7e26f36a",
+   "name": "Rogue_Elena",
+   "rank": "Admin",
+   "balance": 1172466,
+   "kills": 209,
+   "deaths": 275,
+   "playtime": 498779,
+   "skills": {
+    "level": 34,
+    "class": "Vampire"
+   },
+   "kingdom": null,
+   "kingdom_role": null,
+   "first_join": "2026-09-08T18:00:00Z",
+   "last_seen": "2026-12-04T08:00:00Z"
+  },
+  {
+   "uuid": "fcf00fec-b91e-49e5-afe0-9f07cefe2a1f",
+   "name": "Steve",
+   "rank": "VIP",
+   "balance": 1529893,
+   "kills": 357,
+   "deaths": 238,
+   "playtime": 88050,
+   "skills": {
+    "level": 29,
+    "class": "Archer"
+   },
+   "kingdom": null,
+   "kingdom_role": null,
+   "first_join": "2026-11-06T18:00:00Z",
+   "last_seen": "2026-12-05T18:00:00Z"
+  }
+ ],
+ "kingdoms": [
+  {
+   "name": "Ashborne",
+   "color": "#ff5a1f",
+   "king": "Emberlord",
+   "lore": "Forged in the nether, sworn to the crown.",
+   "might": 14891,
+   "lands": 94
+  },
+  {
+   "name": "Frostvale",
+   "color": "#7fe8e0",
+   "king": "IceQueenMia",
+   "lore": "Cold hands, colder raids.",
+   "might": 15393,
+   "lands": 131
+  },
+  {
+   "name": "Obsidian Pact",
+   "color": "#8b5cf6",
+   "king": "VoidWalker_",
+   "lore": "We never break.",
+   "might": 42898,
+   "lands": 8
+  },
+  {
+   "name": "Goldcrest",
+   "color": "#e8b23d",
+   "king": "KingSipz",
+   "lore": "Wealth is power.",
+   "might": 33422,
+   "lands": 96
+  },
+  {
+   "name": "Thornwood",
+   "color": "#3ddc84",
+   "king": "Moss_Hunter",
+   "lore": "The forest remembers.",
+   "might": 54405,
+   "lands": 29
+  }
+ ]
+}
