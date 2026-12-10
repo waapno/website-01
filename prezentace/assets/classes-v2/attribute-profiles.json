@@ -1,0 +1,229 @@
+{
+  "kind": "editorial-relative-profile-not-plugin-stats",
+  "profiles": {
+    "mage": [
+      [
+        "physical",
+        "low",
+        "Staff attacks",
+        "Útoky holí"
+      ],
+      [
+        "magic",
+        "high",
+        "Energy Flux · Explosion Spell",
+        "Energy Flux · Explosion Spell"
+      ],
+      [
+        "defense",
+        "medium",
+        "Reflect · Heal Spell",
+        "Reflect · Heal Spell"
+      ],
+      [
+        "control",
+        "high",
+        "Chronoprohiberis",
+        "Chronoprohiberis"
+      ],
+      [
+        "support",
+        "low",
+        "Heal Spell heals the caster",
+        "Heal Spell léčí samotného kouzelníka"
+      ]
+    ],
+    "firemage": [
+      [
+        "physical",
+        "low",
+        "Staff caster",
+        "Kouzelník s holí"
+      ],
+      [
+        "magic",
+        "high",
+        "Inferno · Meteorite · Phoenix Essence",
+        "Inferno · Meteorite · Phoenix Essence"
+      ],
+      [
+        "defense",
+        "medium",
+        "Fire immunity; spells cost health",
+        "Imunita vůči ohni; kouzla stojí zdraví"
+      ],
+      [
+        "control",
+        "medium",
+        "Phoenix Essence knockback",
+        "Odhazování přes Phoenix Essence"
+      ],
+      [
+        "support",
+        "low",
+        "Offensive fire abilities",
+        "Útočné ohnivé schopnosti"
+      ]
+    ],
+    "juggernaut": [
+      [
+        "physical",
+        "high",
+        "Heavy Strikes · Chain Smash",
+        "Heavy Strikes · Chain Smash"
+      ],
+      [
+        "magic",
+        "low",
+        "Axe-based frontline",
+        "První linie se sekerou"
+      ],
+      [
+        "defense",
+        "high",
+        "Stone Skin · Aegis Protection",
+        "Stone Skin · Aegis Protection"
+      ],
+      [
+        "control",
+        "high",
+        "Throw · Chain Smash",
+        "Throw · Chain Smash"
+      ],
+      [
+        "support",
+        "medium",
+        "Isolates enemies and protects the frontline",
+        "Izoluje nepřátele a kryje první linii"
+      ]
+    ],
+    "arbalist": [
+      [
+        "physical",
+        "high",
+        "Dual Arrows · Execute · range damage",
+        "Dual Arrows · Execute · poškození na dálku"
+      ],
+      [
+        "magic",
+        "low",
+        "Bow and crossbow attacks",
+        "Útoky lukem a kuší"
+      ],
+      [
+        "defense",
+        "medium",
+        "Safe distance and distracting minions",
+        "Bezpečná vzdálenost a minioni odvádějící pozornost"
+      ],
+      [
+        "control",
+        "medium",
+        "Execute effects · Minions Arrow",
+        "Efekty Execute · Minions Arrow"
+      ],
+      [
+        "support",
+        "low",
+        "Primarily ranged damage",
+        "Primárně poškození na dálku"
+      ]
+    ],
+    "vampire": [
+      [
+        "physical",
+        "high",
+        "Blood Lust · Bleed",
+        "Blood Lust · Bleed"
+      ],
+      [
+        "magic",
+        "medium",
+        "Eternal Darkness · Blood Circuit",
+        "Eternal Darkness · Blood Circuit"
+      ],
+      [
+        "defense",
+        "high",
+        "Lifesteal · temporary invulnerability",
+        "Lifesteal · dočasná nezranitelnost"
+      ],
+      [
+        "control",
+        "medium",
+        "Eternal Darkness blinds targets",
+        "Eternal Darkness oslepuje cíle"
+      ],
+      [
+        "support",
+        "low",
+        "Blood abilities sustain the caster",
+        "Krevní schopnosti udržují samotného hráče"
+      ]
+    ],
+    "eidolon": [
+      [
+        "physical",
+        "medium",
+        "Purify · dark-form attacks",
+        "Purify · útoky v Temné formě"
+      ],
+      [
+        "magic",
+        "high",
+        "Fangs · Blackhole",
+        "Fangs · Blackhole"
+      ],
+      [
+        "defense",
+        "high",
+        "Spirit Fire · Spectre · form healing",
+        "Spirit Fire · Spectre · léčení při změně formy"
+      ],
+      [
+        "control",
+        "high",
+        "Defile · Blackhole",
+        "Defile · Blackhole"
+      ],
+      [
+        "support",
+        "medium",
+        "Groups and weakens enemies for the team",
+        "Shlukuje a oslabuje nepřátele pro tým"
+      ]
+    ],
+    "priest": [
+      [
+        "physical",
+        "low",
+        "Team healer and guardian",
+        "Týmový léčitel a strážce"
+      ],
+      [
+        "magic",
+        "high",
+        "Nature’s Call · Nature’s Force",
+        "Nature’s Call · Nature’s Force"
+      ],
+      [
+        "defense",
+        "medium",
+        "Seal of Life · Barrier; Nether/End weakness",
+        "Seal of Life · Barrier; slabina v Netheru/Endu"
+      ],
+      [
+        "control",
+        "high",
+        "Mind Possession · Barrier",
+        "Mind Possession · Barrier"
+      ],
+      [
+        "support",
+        "high",
+        "Kindling of Life · Asclepius",
+        "Kindling of Life · Asclepius"
+      ]
+    ]
+  }
+}

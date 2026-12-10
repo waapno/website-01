@@ -167,6 +167,35 @@
     transform: translateY(-1px);
 }
 
+/* ===== Useful tips & links ===== */
+.sips-tips {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 14px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+.sips-tip {
+    background: rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(146, 118, 79, 0.35);
+    border-radius: 4px;
+    padding: 12px 16px;
+    text-align: left;
+}
+.sips-tip-tag {
+    display: inline-block;
+    font-family: var(--font-heading);
+    font-size: 15px;
+    letter-spacing: 1px;
+    color: #f1c40f;
+    text-shadow: 0 2px 3px #000;
+    margin-bottom: 4px;
+}
+.sips-tip p { margin: 0; }
+.sips-tip code { white-space: normal; }
+.cmd-table a code { color: #9bd1ff; }
+.cmd-table a:hover code { color: #d6ecff; }
+
 /* ===== Language gate (/) ===== */
 .sips-gate {
     display: flex;
