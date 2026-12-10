@@ -205,9 +205,19 @@ body {
     overflow: hidden;
 }
 
+.page-header > a {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    pointer-events: none;
+}
+
 .page-header .header-logo {
     max-height: 60%;
     max-width: 80%;
+    pointer-events: auto;
     filter: drop-shadow(0 4px 15px rgba(0,0,0,0.6));
     transition: transform 0.35s ease, filter 0.35s ease;
 }
